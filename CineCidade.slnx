@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../FestivalCidade/FestivalCidade.csproj" />
   <Project Path="CineCidade/CineCidade.csproj" />
 </Solution>
